@@ -1,0 +1,50 @@
+﻿order_id,order_date,ship_date,customer_id,customer_name,email,city,state,country,region,product_id,product_name,category,quantity,unit_price,discount,shipping_cost,order_status,payment_method
+1001,1/2/2026,1/4/2026,C001,Ava Chen,ava.chen@example.com, New York ,NY,USA, East ,SKU-100,Wireless Mouse,Electronics,2,$24.99 ,0%,$5.99 ,Shipped,Credit Card
+1002,1/3/2026,1/6/2026,C002,Marcus Hill,marcus.hill@example.com,Los Angeles,ca,United States,west,SKU-101,USB-C Hub,electronics,1,$59.99 ,10%,$0.00 ,delivered,CC
+1003,1/4/2026,1/8/2026,C003,Sofia Patel,sofia.patel@example.com,Chicago,IL,usa,midwest,SKU-201,Standing Desk,Home Office,1,$349.00 ,15%,$39.99 ,Delivered,PayPal
+1004,Jan 05 2026,1/9/2026,C004,Noah Smith,noah.smith@example.com,Houston,TX,U.S.,South,SKU-202,Desk Lamp,home office,3,$32.50 ,0.05,$8.99 ,Shipped,credit card
+1005,1/6/2026,1/11/2026,C005,Emma Garcia,emma.garcia@example.com,Phoenix,AZ,US,West,SKU-301,Water Bottle,Outdoor,4,$18.00 ,,$6.50 ,Pending,Apple Pay
+1006,1/7/2026,1/10/2026,C006,Liam Brown,liam.brown@example.com,Philadelphia,PA,USA,East,SKU-302,Trail Backpack,outdoors,1,$89.95 ,20%,$12.00 ,Shipped,PayPal
+1007,1/8/2026,1/7/2026,C007,Olivia Davis,olivia.davis@example.com,San Antonio,TX,usa, south ,SKU-401,Coffee Maker,Kitchen,1,$79.99 ,0%,$9.99 ,Delivered,Credit Card
+1008,1/9/2026,,C008,William Wilson,william.wilson@example.com,San Diego,CA,United States,West,SKU-402,Blender,kitchen,2,$49.99 ,5%,$8.50 ,Pending,Debit Card
+1009,1/10/2026,1/13/2026,C009,Mia Johnson,mia.johnson@example.com,Dallas,TX,USA,South,SKU-501,Yoga Mat,Fitness,2,$22.00 ,0%,$5.00 ,shipped,PayPal
+1010,1/11/2026,1/14/2026,C010,James Lee,james.lee@example.com,San Jose,CA,US,West,SKU-502,Dumbbell Set,Fitness,1,$120.00 ,12%,$18.00 ,Delivered,Credit Card
+1011,1/12/2026,1/16/2026,C011,Isabella Martin,isabella.martin@example.com,Austin,TX,USA,South,SKU-601,Notebook,Stationery,10,$3.50 ,0%,$4.99 ,Delivered,CC
+1012,1/13/2026,1/17/2026,C012,Ben Taylor,ben.taylor@example.com,Jacksonville,FL,usa,South,SKU-602,Pen Set,stationary,5,$7.25 ,10%,$3.99 ,Shipped,PayPal
+1013,1/14/2026,1/18/2026,C013,Charlotte Moore,charlotte.moore@example.com,Fort Worth,TX,United States,south,SKU-701,Monitor,Electronics,1,$199.99 ,25%,$15.00 ,Refunded,Credit Card
+1014,1/15/2026,1/19/2026,C014,Lucas Anderson,lucas.anderson@example.com,Columbus,OH,USA,MidWest,SKU-702,Keyboard,electronic,2,$45.00 ,0%,$6.99 ,Delivered,Debit Card
+1015,1/16/2026,1/21/2026,C015,Amelia Thomas,amelia.thomas@example.com,Charlotte,NC,USA,East,SKU-801,Air Fryer,Kitchen,1,$129.99 ,0.15,$12.99 ,Cancelled,Credit Card
+1016,1/17/2026,1/22/2026,C016,Henry Jackson,henry.jackson@example.com,Indianapolis,IN,USA,Midwest,SKU-802,Knife Set,kitchen,-1,$64.99 ,0%,$7.99 ,Returned,PayPal
+1017,1/18/2026,1/23/2026,C017,Evelyn White,evelyn.white@example.com,Seattle,WA,US,West,SKU-901,Running Shoes,Fitness,2,$95.00 ,10%,$10.00 ,Delivered,Apple Pay
+1018,1/19/2026,1/24/2026,C018,Alexander Harris,alex.harris@example.com,Denver,CO,USA,West,SKU-902,Fitness Tracker,Fitness,1,FREE,0%,$5.99 ,Shipped,Credit Card
+1019,1/20/2026,1/25/2026,C019,Harper Clark,harper.clark@example.com,Boston,MA,usa,East,SKU-100,Wireless Mouse,Electronics,3,$24.99 ,twenty,$5.99 ,Delivered,PayPal
+1020,1/21/2026,1/26/2026,C020,Daniel Lewis,daniel.lewis@example.com,El Paso,TX,USA,South,SKU-301,Water Bottle,Outdoor,0,$18.00 ,0%,$6.50 ,Shipped,Debit Card
+1021,1/22/2026,1/27/2026,C021,Ella Walker,ella.walker@example.com,Nashville,TN,U.S.,South,SKU-302,Trail Backpack,Outdoor,1,$89.95 ,10%,$12.00 ,Delivered,Credit Card
+1022,1/23/2026,1/28/2026,C022,Matthew Hall,matthew.hall@example.com,Detroit,MI,USA,Midwest,SKU-201,Standing Desk,Home Office,1,$349.00 ,,$39.99 ,Shipped,CC
+1023,1/24/2026,1/29/2026,C023,Scarlett Young,scarlett.young@example.com,Portland,OR,usa,West,SKU-202,Desk Lamp,Home Office,4,$32.50 ,5%,$8.99 ,Delivered,PayPal
+1024,not a date,1/30/2026,C024,David King,david.king@example.com,Memphis,TN,USA,South,SKU-401,Coffee Maker,Kitchen,1,$79.99 ,0%,$9.99 ,Pending,Credit Card
+1025,1/26/2026,1/31/2026,C025,Grace Wright,grace.wright@example.com,Oklahoma City,OK,United States,South,SKU-402,Blender,Kitchen,2,,$8.50 ,$8.50 ,Shipped,Debit Card
+1026,1/27/2026,2/1/2026,C026,Joseph Scott,joseph.scott.example.com,Las Vegas,NV,US,West,SKU-501,Yoga Mat,Fitness,three,$22.00 ,0%,$5.00 ,Delivered,PayPal
+1027,1/28/2026,2/2/2026,C027,Chloe Green,chloe.green@example.com,Louisville,KY,USA,South,SKU-502,Dumbbell Set,Fitness,1,$120.00 ,12%,$18.00 ,Cancelled,Credit Card
+1028,1/29/2026,2/3/2026,C028,Samuel Adams,samuel.adams@example.com,Baltimore,MD,usa,East,SKU-601,Notebook,Stationery,15,$3.50 ,0%,$4.99 ,Delivered,Apple Pay
+1029,1/30/2026,2/4/2026,C029,Victoria Baker,victoria.baker@example.com,Milwaukee,WI,USA,Midwest,SKU-602,Pen Set,Stationery,7,$7.25 ,10%,$3.99 ,Shipped,PayPal
+1030,1/31/2026,2/5/2026,C030,Owen Nelson,owen.nelson@example.com,Albuquerque,NM,US,West,SKU-701,Monitor,Electronics,1,$199.99 ,25%,$15.00 ,Delivered,Credit Card
+1031,2/1/2026,2/6/2026,C031,Lily Carter,lily.carter@example.com,Tucson,AZ,USA,west,SKU-702,Keyboard,Electronics,2,$45.00 ,0%,$6.99 ,Shipped,CC
+1032,2/2/2026,2/7/2026,C032,Jack Mitchell,jack.mitchell@example.com,Fresno,CA,United States,West,SKU-801,Air Fryer,Kitchen,1,$129.99 ,15%,$12.99 ,Delivered,Credit Card
+1033,2/3/2026,2/8/2026,C033,Zoey Perez,zoey.perez@example.com,Sacramento,CA,usa,West,SKU-802,Knife Set,Kitchen,1,$64.99 ,0%,$7.99 ,Returned,PayPal
+1034,2/4/2026,2/9/2026,C034,Leo Roberts,leo.roberts@example.com,Kansas City,MO,USA,Midwest,SKU-901,Running Shoes,Fitness,2,$95.00 ,10%,$10.00 ,Delivered,Apple Pay
+1035,2/5/2026,2/10/2026,C035,Hannah Turner,hannah.turner@example.com,Atlanta,GA,USA,East,SKU-902,Fitness Tracker,Fitness,1,$149.99 ,0%,$5.99 ,Shipped,Credit Card
+1036,2/6/2026,2/11/2026,C036,Wyatt Phillips,wyatt.phillips@example.com,Miami,FL,usa,East,SKU-100,Wireless Mouse,Electronics,2,$24.99 ,0%,$5.99 ,Delivered,PayPal
+1037,2/7/2026,2/12/2026,C037,Aria Campbell,aria.campbell@example.com,Raleigh,NC,USA,East,SKU-101,USB-C Hub,Electronics,1,$59.99 ,10%,$0.00 ,Shipped,Credit Card
+1038,2/8/2026,2/13/2026,C038,Nathan Parker,nathan.parker@example.com,Omaha,NE,US,Midwest,SKU-201,Standing Desk,Home Office,1,$349.00 ,15%,$39.99 ,Delivered,Debit Card
+1039,2/9/2026,2/14/2026,C039,Nora Evans,nora.evans@example.com,Minneapolis,MN,USA,Midwest,SKU-202,Desk Lamp,Home Office,2,$32.50 ,5%,$8.99 ,Pending,PayPal
+1040,2/10/2026,2/15/2026,C040,Eli Edwards,eli.edwards@example.com,Tampa,FL,USA,East,SKU-301,Water Bottle,Outdoor,4,$18.00 ,0%,$6.50 ,Delivered,Credit Card
+1041,2/11/2026,2/16/2026,C041,Addison Collins,addison.collins@example.com,Orlando,FL,usa,East,SKU-302,Trail Backpack,Outdoor,1,$89.95 ,10%,$12.00 ,Shipped,Apple Pay
+1042,2/12/2026,2/17/2026,C042,Gabriel Stewart,gabriel.stewart@example.com,New Orleans,LA,USA,South,SKU-401,Coffee Maker,Kitchen,1,$79.99 ,0%,$9.99 ,Delivered,PayPal
+1043,2/13/2026,2/18/2026,C043,Aubrey Sanchez,aubrey.sanchez@example.com,Cleveland,OH,United States,Midwest,SKU-402,Blender,Kitchen,2,$49.99 ,5%,$8.50 ,Shipped,Credit Card
+1044,2/14/2026,2/19/2026,C044,Anthony Morris,anthony.morris@example.com,Pittsburgh,PA,USA,East,SKU-501,Yoga Mat,Fitness,2,$22.00 ,0%,$5.00 ,Delivered,CC
+1045,2/15/2026,2/20/2026,C045,Stella Rogers,stella.rogers@example.com,Cincinnati,OH,usa,Midwest,SKU-502,Dumbbell Set,Fitness,1,$120.00 ,12%,$18.00 ,Shipped,Debit Card
+1045,2/15/2026,2/20/2026,C045,Stella Rogers,stella.rogers@example.com,Cincinnati,OH,usa,Midwest,SKU-502,Dumbbell Set,Fitness,1,$120.00 ,12%,$18.00 ,Shipped,Debit Card
+1046,2/16/2026,2/21/2026,C046,Madison Reed,,St Louis,MO,U.S.,Midwest,SKU-601,Notebook,Stationery,12,$3.50 ,0%,$4.99 ,Delivered,Credit Card
+1047,,2/22/2026,C047,Isaac Cook,isaac.cook@example.com,Boise,ID,USA,West,SKU-602,Pen Set,Stationery,8,$7.25 ,10%,$3.99 ,Pending,PayPal
+1048,2/18/2026,2/23/2026,C048,Brooklyn Morgan,brooklyn.morgan@example.com,Salt Lake City,UT,US,West,SKU-701,Monitor,Electronics,1,$199.99 ,25%,$15.00 ,Delivered,Credit Card

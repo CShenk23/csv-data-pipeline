@@ -1,0 +1,14 @@
+order_id,customer_id,customer_name,email_raw,order_date_raw,ship_date_raw,product_id,product_name,quantity_raw,unit_price_raw,discount_raw,shipping_cost_raw,quality_issue_count,quality_issues
+1007,C007,Olivia Davis,olivia.davis@example.com,1/8/2026,1/7/2026,SKU-401,Coffee Maker,1,$79.99,0%,$9.99,1,ship_date_before_order_date
+1008,C008,William Wilson,william.wilson@example.com,1/9/2026,,SKU-402,Blender,2,$49.99,5%,$8.50,1,missing_ship_date
+1016,C016,Henry Jackson,henry.jackson@example.com,1/17/2026,1/22/2026,SKU-802,Knife Set,-1,$64.99,0%,$7.99,1,invalid_quantity
+1018,C018,Alexander Harris,alex.harris@example.com,1/19/2026,1/24/2026,SKU-902,Fitness Tracker,1,FREE,0%,$5.99,1,invalid_unit_price
+1019,C019,Harper Clark,harper.clark@example.com,1/20/2026,1/25/2026,SKU-100,Wireless Mouse,3,$24.99,twenty,$5.99,1,invalid_discount
+1020,C020,Daniel Lewis,daniel.lewis@example.com,1/21/2026,1/26/2026,SKU-301,Water Bottle,0,$18.00,0%,$6.50,1,invalid_quantity
+1024,C024,David King,david.king@example.com,not a date,1/30/2026,SKU-401,Coffee Maker,1,$79.99,0%,$9.99,1,invalid_order_date
+1025,C025,Grace Wright,grace.wright@example.com,1/26/2026,1/31/2026,SKU-402,Blender,2,,$8.50,$8.50,2,invalid_unit_price; invalid_discount
+1026,C026,Joseph Scott,joseph.scott.example.com,1/27/2026,2/1/2026,SKU-501,Yoga Mat,three,$22.00,0%,$5.00,2,invalid_email; invalid_quantity
+1045,C045,Stella Rogers,stella.rogers@example.com,2/15/2026,2/20/2026,SKU-502,Dumbbell Set,1,$120.00,12%,$18.00,1,duplicate_row
+1045,C045,Stella Rogers,stella.rogers@example.com,2/15/2026,2/20/2026,SKU-502,Dumbbell Set,1,$120.00,12%,$18.00,1,duplicate_row
+1046,C046,Madison Reed,,2/16/2026,2/21/2026,SKU-601,Notebook,12,$3.50,0%,$4.99,1,missing_email
+1047,C047,Isaac Cook,isaac.cook@example.com,,2/22/2026,SKU-602,Pen Set,8,$7.25,10%,$3.99,1,missing_order_date
